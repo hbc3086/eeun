@@ -1,0 +1,643 @@
+<?php 
+include_once("../include/inc_Head.php"); 
+include_once ("../eeun/lib/latest.lib.php");
+define('_INDEX_', true);
+?>
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TD7VMGN8SE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-TD7VMGN8SE');
+</script>
+
+<style type="text/css">
+	/* 팝업레이어 */
+	#hd_pop {z-index:9000;position:fixed;margin:0 auto;width:100%;height:0}
+	#hd_pop h2 {position:absolute;font-size:0;line-height:0;overflow:hidden}
+	.hd_pops {position:absolute;border:1px solid #e9e9e9;background:#fff}
+	.hd_pops_con {position: relative;}
+    #hd_pops_3 .hd_pops_con > a:nth-child(2) {
+        display: block;
+        position: absolute;
+        width: 172px;
+        height: 39px;
+        bottom: 29px;
+        right: 198px;
+        z-index: 9999;
+        cursor: pointer;
+    }
+    #hd_pops_3 .hd_pops_con > a:nth-child(3) {
+        display: block;
+        position: absolute;
+        width: 125px;
+        height: 39px;
+        bottom: 29px;
+        right: 31px;
+        z-index: 9999;
+        cursor: pointer;
+    }
+    
+	.hd_pops_footer {padding:10px 0;background:#000;color:#fff;text-align:right}
+	.hd_pops_footer button {margin-right:5px;padding:5px 10px;border:0;background:#393939;color:#fff}
+	@media all and (max-width:680px){
+	#hd_pops_2{top:10px !important; left: 10px !important;}
+	}
+	</style>
+
+
+<body id="main">
+    <?php if(defined('_INDEX_')) {include G5_BBS_PATH.'/newwin.inc.php';} ?>
+    <?php include_once("./inc_Top.php"); ?>
+    <?php include_once("./menu.php"); ?>
+    <section class="hero-section">
+        <div class="hero-bg-fixed"></div>
+        <!-- <div class="hero-bg-pattern"></div> -->
+        
+        <div class="swiper heroSwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="slide-content">
+                        <div class="slide-text">
+                            <h1 class="slide-title">
+                                말이 성과가 되다!
+                            </h1>
+                            <h2 class="slide-subtitle">
+                                내일을 바꾸는 스피치,<br>
+                                Speak for Tomorrow
+                            </h2>
+                            <p class="slide-desc">
+                                현직 방송인이 직접 코칭하는<br>
+                                하이브리드 프리미엄 스피치 아카데미
+                            </p>
+                            <a href="../eeun/bbs/write.php?bo_table=B" class="slide-cta">
+                                <!-- <span class="cta-label">CTA</span> -->
+                                <span class="cta-text">무료 1:1 스피치 진단 신청하기</span>
+                            </a>
+                        </div>
+                        <div class="slide-visual">
+                            <!-- <div class="visual-bg"></div> -->
+                            <div class="visual-persons">
+                                <img src="../images/slide3.png">
+                            </div>
+                            <!-- <p class="visual-caption">이은스피치랩 <b>박진우</b> 원장</p> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slide-content">
+                        <div class="slide-text">
+                            <h1 class="slide-title">
+                                리더의 언어를 배우다
+                            </h1>
+                            <h2 class="slide-subtitle">
+                                경영진을 위한<br>
+                                프리미엄 스피치 코칭
+                            </h2>
+                            <p class="slide-desc">
+                                CEO, 임원, 리더를 위한 맞춤형 1:1 스피치 트레이닝
+                            </p>
+                            <a href="sub3_2.html" class="slide-cta">
+                                <!-- <span class="cta-label">CTA</span> -->
+                                <span class="cta-text">프로그램 자세히 보기</span>
+                                <!-- <span class="cta-arrow">→</span> -->
+                            </a>
+                        </div>
+                        <div class="slide-visual">
+                            <!-- <div class="visual-bg"></div> -->
+                            <div class="visual-persons">
+                                <img src="../images/slide1.png">
+                            </div>
+                            <!-- <p class="visual-caption">이은스피치랩 <b>김진숙</b> 대표원장</p> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="slide-content">
+                        <div class="slide-text">
+                            <h1 class="slide-title">
+                                자신감을 키우다!
+                            </h1>
+                            <h2 class="slide-subtitle">
+                                당당한 스피치로<br>
+                                성공을 이끌어가세요
+                            </h2>
+                            <p class="slide-desc">
+                                체계적인 커리큘럼으로 누구나 프로 스피커가 될 수 있습니다
+                            </p>
+                            <a href="sub3_2.html" class="slide-cta">
+                                <!-- <span class="cta-label">CTA</span> -->
+                                <span class="cta-text">프로그램 자세히 보기</span>
+                            </a>
+                        </div>
+                        <div class="slide-visual">
+                            <!-- <div class="visual-bg"></div> -->
+                            <div class="visual-persons">
+                                <img src="../images/slide2.png">
+                            </div>
+                            <!-- <p class="visual-caption">이은스피치랩 <b>박진우</b> 원장</p> -->
+                        </div>
+                    </div>
+                </div>
+                <!-- <div class="swiper-slide">
+                    <div class="slide-content">
+                        <div class="slide-text">
+                            <h1 class="slide-title">리더의 언어를 배우다</h1>
+                            <h2 class="slide-subtitle">경영진을 위한<br>프리미엄 스피치 코칭</h2>
+                            <p class="slide-desc">CEO, 임원, 리더를 위한 맞춤형 1:1 스피치 트레이닝</p>
+                            <a href="../eeun/bbs/board.php?bo_table=B" class="slide-cta">
+                                <span class="cta-text">임원 코칭 문의하기</span>
+                            </a>
+                        </div>
+                        <div class="slide-visual">
+                            <div class="visual-persons">
+                                <img src="../images/slide1.png">
+                                
+                            </div>
+                            <p class="visual-caption">김진숙 대표원장 & 박진우 원장</p>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+            
+            <div class="swiper-pagination"></div>
+            
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+        </div>
+    </section>
+    <div id="section0" class="section">
+        <div class="inner">
+            <div class="title">
+                <p>
+                    "우리는 말하기를 가르치지 않습니다.<br>
+                    <b>'성과로 이어지는 말'</b>을 설계합니다."
+                </p>
+            </div>
+            <div class="video">
+                <iframe width="100%" height="100%" src="https://www.youtube.com/embed/BFxbCw1wkFs?si=UNhouPje3KXRdTrM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+        <img src="../images/section0_bg.png">
+    </div>
+    <div id="section1" class="section">
+        <div class="inner">
+            <div class="title">
+                <strong>이런 분께 추천합니다</strong>
+                <p>
+                    말의 기술을 넘어 삶의 변화를<br>
+                    바꾸고 싶으세요?<br><br>
+                    이은 스피치랩이 해결해 드립니다!
+                </p>
+            </div>
+            <div class="content">
+                <div class="area scroll_on type_left">
+                    <img src="../images/section1_img1.png" alt="">
+                    <div class="txt">
+                        <span>01</span>
+                        <p>
+                            중요한 발표나<br>
+                            브리핑을 앞둔 리더
+                        </p>
+                    </div>
+                </div>
+                <div class="area scroll_on type_right">
+                    <div class="txt">
+                        <span>02</span>
+                        <p>
+                            면접·입시에서<br>
+                            말의 임팩트를 높이고 싶은 청년
+                        </p>
+                    </div>
+                    <img src="../images/section1_img2.png" alt="">
+                </div>
+                <div class="area scroll_on type_left">
+                    <img src="../images/section1_img3.png" alt="">
+                    <div class="txt">
+                        <span>03</span>
+                        <p>
+                            조직 내 소통과<br>
+                            보고를 개선하고 싶은 실무자
+                        </p>
+                    </div>
+                </div>
+                <div class="area scroll_on type_right">
+                    <div class="txt">
+                        <span>04</span>
+                        <p>
+                            말로 신뢰와 성과를<br>
+                            만들고 싶은 모든 리더
+                        </p>
+                    </div>
+                    <img src="../images/section1_img4.png" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="img">
+            <img src="../images/section1_bg.png" alt="">
+        </div>
+    </div>
+    <div id="section2" class="section">
+        <div class="inner">
+            <div class="title">
+                <div class="txt">
+                    <strong>프로그램</strong>
+                    <p>
+                        리더십 · 신뢰 · 품격을 완성하는 소통능력을<br>
+                        길러 드립니다.
+                    </p>
+                </div>
+                <a href="../eeun/bbs/write.php?bo_table=B">커뮤니케이션 진단 상담받기</a>
+            </div>
+            <!-- <ul id="kwicks-panel">
+                <li id="panel-1" class="on">
+                    <div class="txt">
+                        <strong>직장인 취업 입시 스피치</strong>
+                        <img src="../images/panel-1.png">
+                        <p>
+                            리더의 말은 곧 브랜드입니다. 당시느이 한마디가 조직의 방향을 결정합니다.<br>
+                            현직 방송인 코치진이 리더의 언어를 '성과로 연결되는 메시지'로 설계합니다.<br>
+                            "회의브리핑인터뷰에서 설득력과 존재감을 높이고 싶은 CEO공직자에게"
+                        </p>
+                    </div>
+                </li>
+                <li id="panel-2" class="off">
+                    <div class="txt">
+                        <strong>경영진 스피치 써클</strong>
+                        <img src="../images/panel-1.png">
+                        <p>
+                            리더의 말은 곧 브랜드입니다. 당시느이 한마디가 조직의 방향을 결정합니다.<br>
+                            현직 방송인 코치진이 리더의 언어를 '성과로 연결되는 메시지'로 설계합니다.<br>
+                            "회의브리핑인터뷰에서 설득력과 존재감을 높이고 싶은 CEO공직자에게"
+                        </p>
+                    </div>
+                </li>
+                <li id="panel-3" class="off">
+                    <div class="txt">
+                        <strong>리더십 스피치</strong>
+                        <img src="../images/panel-1.png">
+                        <p>
+                            리더의 말은 곧 브랜드입니다. 당시느이 한마디가 조직의 방향을 결정합니다.<br>
+                            현직 방송인 코치진이 리더의 언어를 '성과로 연결되는 메시지'로 설계합니다.<br>
+                            "회의브리핑인터뷰에서 설득력과 존재감을 높이고 싶은 CEO공직자에게"
+                        </p>
+                    </div>
+                </li>
+                <li id="panel-4" class="off">
+                    <div class="txt">
+                        <strong>기업 교육</strong>
+                        <img src="../images/panel-1.png">
+                        <p>
+                            리더의 말은 곧 브랜드입니다. 당시느이 한마디가 조직의 방향을 결정합니다.<br>
+                            현직 방송인 코치진이 리더의 언어를 '성과로 연결되는 메시지'로 설계합니다.<br>
+                            "회의브리핑인터뷰에서 설득력과 존재감을 높이고 싶은 CEO공직자에게"
+                        </p>
+                    </div>
+                </li>
+            </ul> -->
+            <div class="container">
+                <div class="kwicks-wrapper">
+                    <ul class="kwicks" id="kwicks">
+                        <li class="kwick active">
+                            <div class="kwick-images">
+                                <div class="kwick-img-main" style="background-image: url('https://images.unsplash.com/photo-1478147427282-58a87a120781?w=600&q=80')"></div>
+                                <!-- <div class="kwick-img-sub" style="background-image: url('https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=400&q=80')"></div> -->
+                            </div>
+                            <div class="kwick-content">
+                                <h3 class="kwick-title-h">Executive Speech Circle</h3>
+                                <p class="kwick-desc">
+                                    리더의 말이 조직의 방향을 결정합니다.<br>
+                                    CEO·임원·핵심 리더를 위한<br>
+                                    프리미엄 소규모 스피치 코칭 프로그램<br>
+                                    회의·보고·설득의 순간,<br>
+                                    말의 구조 하나가 의사결정과 성과를 바꿉니다.<br>
+                                    현직 방송인 출신 코치진의<br>
+                                    1:1 밀착 피드백과 실전 훈련으로<br>
+                                    리더의 커뮤니케이션 역량을 한 단계 끌어올립니다.
+                                </p>
+                                <a href="../eeun/bbs/write.php?bo_table=B">경영진 스피치 상담신청</a>
+                            </div>
+                            <span class="kwick-title-v">Executive Speech Circle</span>
+                        </li>
+                        <li class="kwick">
+                            <div class="kwick-images">
+                                <div class="kwick-img-main" style="background-image: url('https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=600&q=80')"></div>
+                                <!-- <div class="kwick-img-sub" style="background-image: url('https://images.unsplash.com/photo-1557804506-669a67965ba0?w=400&q=80')"></div> -->
+                            </div>
+                            <div class="kwick-content">
+                                <h3 class="kwick-title-h">기업·기관 커뮤니케이션 교육</h3>
+                                <p class="kwick-desc">
+                                    기업은 ‘말’로 성과를 만듭니다.<br>
+                                    기업교육은 말의 기술이 아니라, 조직의 성과 구조를 설계하는 일입니다.<br>
+                                    리더의 보고, 회의, 설득, 브리핑이 실행과 결과로 이어지도록 이은스피치랩은<br>
+                                    기업 맞춤형 커뮤니케이션 교육을 제공합니다.
+                                </p>
+                                <a href="../eeun/bbs/write.php?bo_table=C">기업·기관교육 제안서 요청하기</a>
+                            </div>
+                            <span class="kwick-title-v">기업·기관 커뮤니케이션 교육</span>
+                        </li>
+                        <li class="kwick">
+                            <div class="kwick-images">
+                                <div class="kwick-img-main" style="background-image: url('https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=600&q=80')"></div>
+                                <!-- <div class="kwick-img-sub" style="background-image: url('https://images.unsplash.com/photo-1560439514-4e9645039924?w=400&q=80')"></div> -->
+                            </div>
+                            <div class="kwick-content">
+                                <h3 class="kwick-title-h">리더십 스피치</h3>
+                                <p class="kwick-desc">
+                                    리더의 말은 결과를 만듭니다<br>
+                                    보고·회의·설득의 순간,<br>
+                                    말의 구조 하나가 조직의 판단을 바꿉니다.<br>
+                                    리더의 말은 사람을 움직이기도 하고, 멈추게 하기도 합니다.<br>
+                                    이은스피치랩의 리더십 스피치는 화려한 말하기가 아닌 조직을 움직이는 말의 구조를 훈련합니다.<br>
+                                    현직 방송인이 직접 코칭하며, 리더가 실제로 마주하는 보고·회의·설득 상황을 중심으로<br>
+                                    말의 흐름, 전달력, 설득 구조를 설계합니다.<br>
+                                    말이 바뀌면 회의의 밀도와 결정의 속도가 달라집니다.<br>
+                                    리더의 한마디가 성과로 이어지도록 실전 중심으로 코칭 합니다.
+
+                                </p>
+                                <a href="../eeun/bbs/write.php?bo_table=B">리더십 스피치 상담신청</a>
+                            </div>
+                            <span class="kwick-title-v">리더십 스피치</span>
+                        </li>
+                        <li class="kwick">
+                            <div class="kwick-images">
+                                <div class="kwick-img-main" style="background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&q=80')"></div>
+                                <!-- <div class="kwick-img-sub" style="background-image: url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80')"></div> -->
+                            </div>
+                            <div class="kwick-content">
+                                <h3 class="kwick-title-h">직장인 실무 스피치 & 커뮤니케이션
+                                </h3>
+                                <p class="kwick-desc">
+                                    성과는 말에서 시작됩니다.<br>
+                                    보고·회의·설득의 순간,<br>
+                                    말의 구조 하나가 결과를 바꿉니다.<br>
+                                    현직 방송인이 직접 코칭하는<br>
+                                    직장인 실무 중심 커뮤니케이션 트레이닝
+                                </p>
+                                <a href="../eeun/bbs/write.php?bo_table=B">내 커뮤니케이션 진단받기</a>
+                            </div>
+                            <span class="kwick-title-v">직장인 실무 스피치 & 커뮤니케이션
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="section3" class="section">
+        <div class="inner">
+            <div class="title">
+                <strong>이은 스피치랩 강사소개</strong>
+                <p>
+                    성과를 만드는 말에는 이유가 있습니다.<br>
+                    현직 방송인의 실전 기준으로 직장인의 말하기를 업무 성과로 설계합니다.
+                </p>
+                <img src="../images/eeunspeechlab.png">
+            </div>
+            <div class="sc6_1">
+                <div class="left scroll_on type_left">
+                    <div class="info">
+                        <p><b>김진숙</b> 대표원장</p>
+                        <span>보고·발표에서 말이 정리되지 않아 고민이라면,</span>
+                        <ul>
+                            <li>핵심이 보이도록 말의 구조부터 잡아주는 코칭</li>
+                            <li>논리와 감정을 함께 설계해 신뢰를 만드는 전달력</li>
+                            <li>회의·보고·공식석상에 바로 쓰는 실무형 스피치 트레이닝</li>
+                            <li>말 한마디로 전문가처럼 보이게 만드는 표현 전략</li>
+                        </ul>
+                        <button onclick="location.href='sub2_1.html'">자세히 보기</button>
+                    </div>
+                </div>
+                <div class="right scroll_on type_right">
+                    <div class="info">
+                        <p><b>박진우</b> 원장</p>
+                        <span>말할 때 긴장하고 자신감이 떨어진다면,</span>
+                        <ul>
+                            <li>발성·톤·표정·시선까지 말하는 인상을 바꾸는 훈련</li>
+                            <li>반복 실습과 즉각 피드백으로 말하는 감각을 몸에 남기는 코칭</li>
+                            <li>발표·회의·카메라 상황까지 업무 환경 그대로 적용</li>
+                            <li>준비한 말을 끝까지 전달하게 만드는 실전 트레이닝</li>
+                        </ul>
+                        <button onclick="location.href='sub2_2.html'">자세히 보기</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="phrase" class="section">
+        <div class="inner">
+            <p>
+                <b>이은스피치랩의 차별화</b>
+                실시간 + 현장, 두 가지를 모두 잡은<br>
+                하이브리드 스피치 시스템
+            </p>
+            <p>
+                <b>이은스피치랩</b>은<br>
+                실시간 Zoom 수업과 오프라인 대면 교정을 결합한<br>
+                하이브리드 스피치랩입니다. 온라인으로 효율적으로 훈련하고,<br>
+                마지막은 반드시 현장에서 말의 완성도를 점검합니다.
+            </p>
+        </div>
+    </div>
+    <div id="section3_5" class="section">
+        <div class="inner">
+            <div class="title">
+                <p>
+                    <b>Hybrid System</b>
+                    말의 구조는 온라인에서 만들고, 전달력은 현장에서 완성합니다.
+                </p>
+            </div>
+            <div class="box_area scroll_on type_bottom">
+                <div class="box">
+                    <p>
+                        실시간 + 오프라인<br>
+                        완성형 커리큘럼
+                    </p>
+                </div>
+                <div class="box">
+                    <p>
+                        총 6회 과정 중,<br>
+                        마지막 2회 오프라인 대면 수업
+                    </p>
+                </div>
+                <div class="box">
+                    <p>
+                        전국 어디서든 참여<br>
+                        가능한 실시간 Zoom 수업
+                    </p>
+                </div>
+                <div class="box">
+                    <p>
+                        현직 방송인 강사진의<br>
+                        즉각 피드백
+                    </p>
+                </div>
+                <div class="box">
+                    <p>
+                        발음 · 표정 · 시선 ·<br>
+                        톤 · 전달력 코칭
+                    </p>
+                </div>
+                <div class="box">
+                    <p>
+                        3~5인 소규모<br>
+                        맞춤 진행
+                    </p>
+                </div>
+            </div>
+            <div class="bottom">
+                이은스피치랩 선착순 모집 중 · 무료 상담 신청 가능
+                <a href="../eeun/bbs/write.php?bo_table=B">무료 상담 신청하기</a>
+            </div>
+        </div>
+    </div>
+    <div id="section4" class="section">
+        <div class="inner">
+            <!-- <?php echo latest('pic_block','D',3,10); ?> -->
+            <div class="left">
+                <div class="title">
+                    <strong>News & Media</strong>
+                    <p>
+                        이은 스피치랩의 다양한 활동과<br>
+                        생생한 정보를 만나보세요.
+                    </p>
+                </div>
+                <div class="nav">
+                    <button class="nav-btn swiper-prev">
+                        <span class="arrow-left"></span> PREV
+                    </button>
+                    <button class="nav-btn swiper-next">
+                        NEXT <span class="arrow-right"></span>
+                    </button>
+                </div>
+                <button class="more" onclick="location.href='../eeun/bbs/board.php?bo_table=D'">자세히 보기</button>
+            </div>
+            <div class="right">
+                <div class="swiper newsSwiper">
+                    <div class="swiper-wrapper">
+                        <?php echo latest('pic_news', 'D', 8, 60); ?>
+                        <!-- <div class="swiper-slide">
+                            <div class="news-card">
+                                <div class="news-card-img" style="background-image: url('../images/news1.jpg')"></div>
+                                <div class="news-card-content">
+                                    <h3 class="news-card-title">조선일보 주최 [소비자가 선택한 2025 최고의 브랜드] 대상 수상</h3>
+                                    <p class="news-card-desc">프리미엄 스피치·커뮤니케이션 교육기관 이은스피치랩(대표원장 김진숙)이 조선일보 주최 [소비자가 선택한 2025 최고의 브랜드] 시상에서…</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="news-card">
+                                <div class="news-card-img" style="background-image: url('../images/news4.jpg')"></div>
+                                <div class="news-card-content">
+                                    <h3 class="news-card-title">스피치 전문가_김진숙 대표원장<br class="pc"><br class="pc"></h3>
+                                    <p class="news-card-desc">이은스피치랩의 김진숙 대표원장은 현재 방송 현장에서 활발히 활동하며, 리더와 공직자를 대상으로 한…<br class="pc"><br class="pc"></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="news-card">
+                                <div class="news-card-img" style="background-image: url('../images/news2.jpg'); background-size: contain;"></div>
+                                <div class="news-card-content">
+                                    <h3 class="news-card-title">[선택받는 리더의 미디어 스피치]<br class="pc"><br class="pc"></h3>
+                                    <p class="news-card-desc">김진숙 대표원장의 교육 철학이 담긴 저서 소개<br class="pc"><br class="pc"><br class="pc"></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="news-card">
+                                <div class="news-card-img" style="background-image: url('../images/news3.jpg')"></div>
+                                <div class="news-card-content">
+                                    <h3 class="news-card-title">이은스피치랩 홈페이지 오픈 안내<br class="pc"><br class="pc"></h3>
+                                    <p class="news-card-desc">이은스피치랩 공식 홈페이지가 오픈되었습니다.<br class="pc"><br class="pc"><br class="pc"></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="news-card">
+                                <div class="news-card-img" style="background-image: url('../images/news1.jpg')"></div>
+                                <div class="news-card-content">
+                                    <h3 class="news-card-title">조선일보 주최 [소비자가 선택한 2025 최고의 브랜드] 대상 수상</h3>
+                                    <p class="news-card-desc">프리미엄 스피치·커뮤니케이션 교육기관 이은스피치랩(대표원장 김진숙)이 조선일보 주최 [소비자가 선택한 2025 최고의 브랜드] 시상에서…</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="news-card">
+                                <div class="news-card-img" style="background-image: url('../images/news4.jpg')"></div>
+                                <div class="news-card-content">
+                                    <h3 class="news-card-title">스피치 전문가_김진숙 대표원장<br class="pc"><br class="pc"></h3>
+                                    <p class="news-card-desc">이은스피치랩의 김진숙 대표원장은 현재 방송 현장에서 활발히 활동하며, 리더와 공직자를 대상으로 한…<br class="pc"><br class="pc"></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="news-card">
+                                <div class="news-card-img" style="background-image: url('../images/news2.jpg'); background-size: contain;"></div>
+                                <div class="news-card-content">
+                                    <h3 class="news-card-title">[선택받는 리더의 미디어 스피치]<br class="pc"><br class="pc"></h3>
+                                    <p class="news-card-desc">김진숙 대표원장의 교육 철학이 담긴 저서 소개<br class="pc"><br class="pc"><br class="pc"></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="news-card">
+                                <div class="news-card-img" style="background-image: url('../images/news3.jpg')"></div>
+                                <div class="news-card-content">
+                                    <h3 class="news-card-title">이은스피치랩 홈페이지 오픈 안내<br class="pc"><br class="pc"></h3>
+                                    <p class="news-card-desc">이은스피치랩 공식 홈페이지가 오픈되었습니다.<br class="pc"><br class="pc"><br class="pc"></p>
+                                </div>
+                            </div>
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="section5" class="section">
+        <div class="inner">
+            <div class="title">
+                <strong>Partners</strong>
+                <p>함께한 기관, 그리고 신뢰의 기록</p>
+                <span>
+                    이은스피치램은 정부 · 공공기관 · 기업 등<br>
+                    200여 기관과 함께 했습니다.
+                </span>
+            </div>
+            <button onclick="location.href='sub4_1.html'">자세히 보기</button>
+            <div class="logo">
+                <ul>
+                    <li>
+                        <img src="../images/partners01.png" alt="SK">
+                    </li>
+                    <li>
+                        <img src="../images/partners02.png" alt="삼성">
+                    </li>
+                    <li>
+                        <img src="../images/partners03.png" alt="우리은행">
+                    </li>
+                    <li>
+                        <img src="../images/partners04.png" alt="동아일보">
+                    </li>
+                    <li>
+                        <img src="../images/partners05.png" alt="TV조선">
+                    </li>
+                    <li>
+                        <img src="../images/partners06.png" alt="행정안전부">
+                    </li>
+                    <li>
+                        <img src="../images/partners07.png" alt="인사혁신처">
+                    </li>
+                </ul>
+            </div>
+            <div class="bottom">
+                <!-- <img src="../images/sample.png"> -->
+				<?php echo latest('theme/pic_w' ,'W', 4,23); ?>
+            </div>
+        </div>
+    </div>
+</body>
+<?php include_once("../include/inc_Tail.php"); ?>
